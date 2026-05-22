@@ -1,4 +1,4 @@
-# 🌌 AntiGravity: RegAI Compliance Suite
+# 🌌  RegAI Compliance Suite
 
 > **Empowering Corporate Compliance through Autonomous AI & Advanced RAG Pipelines**
 
